@@ -10,8 +10,7 @@ export const portfolioConfig = {
   email: 'gokulav02@gmail.com',
   github: 'https://github.com/gokulav02',
   linkedin: 'https://linkedin.com/in/gokulavasan',
-  twitter: 'https://x.com/gokulavasan',
-  location: 'Coimbatore, India',
+  location: 'Chennai, India',
 };
 
 export const performanceMetrics: PerformanceMetric[] = [
@@ -23,10 +22,10 @@ export const performanceMetrics: PerformanceMetric[] = [
     highlight: 'Top 4.2% Globally',
     description: 'Consistent problem solver with extensive focus on advanced graph algorithms, dynamic programming, and data structure optimizations.',
     stats: [
-      { label: 'Total Solved', value: '680+' },
+      { label: 'Total Solved', value: '180+' },
       { label: 'Contest Rating', value: '1,942' },
-      { label: 'Global Ranking', value: 'Top 4.2%' },
-      { label: 'Consistency', value: '350+ Day Streak' },
+      { label: 'Global Ranking', value: 'Top 14.2%' },
+      { label: 'Consistency', value: '50+ Day Streak' },
     ],
     profileUrl: 'https://leetcode.com',
     badge: 'Knight',
@@ -40,8 +39,8 @@ export const performanceMetrics: PerformanceMetric[] = [
     description: 'Regular competitive programmer in long challenges and Starters rounds, excelling in combinatorics and number theory.',
     stats: [
       { label: 'Rating', value: '1,842' },
-      { label: 'Stars', value: '4 Star ★★★★' },
-      { label: 'Division', value: 'Div 1' },
+      { label: 'Stars', value: '2 Star ★★' },
+      { label: 'Division', value: 'Div 4' },
       { label: 'Contests Played', value: '38' },
     ],
     profileUrl: 'https://codechef.com',
@@ -51,9 +50,9 @@ export const performanceMetrics: PerformanceMetric[] = [
     id: 'codeforces',
     name: 'CodeForces',
     label: 'Rank',
-    value: 'Expert (1,648)',
+    value: 'Expert (1,148)',
     highlight: 'Peak 1,648',
-    description: 'Active participant in rated Div 2 rounds with emphasis on speed, clean implementation, and algorithmic robustness.',
+    description: 'Active participant in rated Div 4 rounds with emphasis on speed, clean implementation, and algorithmic robustness.',
     stats: [
       { label: 'Max Rating', value: '1,648' },
       { label: 'Current Rank', value: 'Expert' },
@@ -62,22 +61,6 @@ export const performanceMetrics: PerformanceMetric[] = [
     ],
     profileUrl: 'https://codeforces.com',
     badge: 'Expert',
-  },
-  {
-    id: 'gfg',
-    name: 'GFG',
-    label: 'Score',
-    value: '1,420+ pts',
-    highlight: 'Institute Rank #1',
-    description: 'Ranked #1 at Coimbatore Institute of Technology (CIT) portal with extensive contributions to algorithm explanations and problem solving.',
-    stats: [
-      { label: 'Coding Score', value: '1,420+' },
-      { label: 'Campus Rank', value: '#1 at CIT' },
-      { label: 'Articles & Solutions', value: '18+' },
-      { label: 'Problems Solved', value: '450+' },
-    ],
-    profileUrl: 'https://geeksforgeeks.org',
-    badge: 'Campus #1',
   },
 ];
 
@@ -102,11 +85,11 @@ export const experienceData: ExperienceItem[] = [
 ];
 
 export const educationData: EducationItem = {
-  institution: 'Coimbatore Institute of Technology (CIT)',
+  institution: 'Chennai Institute of Technology (CIT)',
   degree: 'Bachelor of Engineering in Computer Science and Engineering',
   period: '2023 - 2027',
-  gpa: '9.1 / 10.0 CGPA',
-  location: 'Coimbatore, Tamil Nadu',
+  gpa: '8.5 / 10.0 CGPA',
+  location: 'Chennai, Tamil Nadu',
   focus: [
     'Advanced Data Structures & Algorithms',
     'Database Management Systems & Distributed Databases',
@@ -116,76 +99,86 @@ export const educationData: EducationItem = {
   ],
 };
 
+export interface ProjectItem {
+  id: string;
+  title: string;
+  category: string;
+  categoryLabel: string;
+  tagline: string;
+  description: string;
+  impactMetric: string;
+  technologies: string[];
+  githubUrl: string;
+  demoUrl?: string;
+  highlights: string[];
+}
+
 export const projectsData: ProjectItem[] = [
   {
-    id: 'pulse-analytics',
-    title: 'PulseAnalytics: Real-Time Stream Intelligence',
-    category: 'data-science',
-    categoryLabel: 'Data Science & Streaming',
-    tagline: 'High-throughput stream engine calculating predictive latency models on live event logs.',
-    description:
-      'Engineered a distributed telemetry aggregator handling millions of socket events per minute with automated drift detection and sub-50ms analytics rendering.',
-    impactMetric: 'Sub-50ms query latency over 10M records',
-    technologies: ['Python', 'FastAPI', 'Apache Kafka', 'ClickHouse', 'React', 'TypeScript', 'Tailwind CSS'],
-    githubUrl: 'https://github.com/gokulav02/pulse-analytics',
-    demoUrl: 'https://pulse-analytics-demo.dev',
-    highlights: [
-      'Achieved 12,000 requests/sec throughput under distributed load testing.',
-      'Custom time-series downsampling algorithm saving 40% cold-storage footprint.',
-    ],
-  },
-  {
-    id: 'algoverse',
-    title: 'Algoverse: Containerized Code Execution Sandbox',
+    id: 'virtual-hid-handheld-core',
+    title: 'Virtual HID Handheld Core Engine',
     category: 'systems',
-    categoryLabel: 'Systems & Full-Stack',
-    tagline: 'Zero-trust distributed online code execution platform with sub-second sandbox lifecycle.',
+    categoryLabel: 'Embedded Systems & Linux Kernel',
+    tagline: 'Zero-hardware virtual gamepad transformation pipeline using Linux evdev & uinput interfaces[cite: 1].',
     description:
-      'Architected an isolated container execution microservice supporting Python, C++, and Go with memory throttling, CPU quotas, and real-time execution streaming.',
-    impactMetric: 'Zero-leak sandbox recycling in <75ms',
-    technologies: ['TypeScript', 'Go', 'Docker', 'Node.js', 'WebSockets', 'Redis', 'Tailwind CSS'],
-    githubUrl: 'https://github.com/gokulav02/algoverse-sandbox',
-    demoUrl: 'https://algoverse.dev',
+      'Engineered an industrial-grade input interception engine written in C99 that converts standard USB keyboards into functional handheld gaming controller interfaces via kernel-level event mapping[cite: 1].',
+    impactMetric: 'Sub-millisecond raw scan code interception & virtualization[cite: 1]',
+    technologies: ['C99', 'Linux Kernel (evdev/uinput)', 'CMake', 'POSIX Threads', 'Shell'],
+    githubUrl: 'https://github.com/Gokulovasan/Virtual-HID-Handheld-Core',
     highlights: [
-      'Restricted seccomp-bpf system calls preventing unauthorized kernel socket access.',
-      'Interactive visual step-debugger rendering AST execution tree in real-time.',
+      'Implemented relative pointer acceleration and dynamic D-Pad mapping without custom microcontroller hardware[cite: 1].',
+      'Leveraged C99 and POSIX threads to achieve low-latency input streaming for retro gaming emulators[cite: 1].',
     ],
   },
   {
-    id: 'neuromed',
-    title: 'NeuroMed: Multimodal Clinical Diagnostic Pipeline',
-    category: 'data-science',
-    categoryLabel: 'Deep Learning & Healthcare',
-    tagline: 'Dual-branch transformer fusing radiological chest scans with longitudinal tabular EHR data.',
+    id: 'huffman-desktop-app',
+    title: 'Huffman Desktop File Compressor',
+    category: 'systems',
+    categoryLabel: 'Systems & Algorithms',
+    tagline: 'Cross-platform desktop compression tool powered by a custom C++ algorithm engine.',
     description:
-      'Implemented an early-stage pneumonia and cardiomegaly triage model utilizing Vision Transformers (ViT) alongside gradient-boosted tabular encoders.',
-    impactMetric: '94.6% ROC-AUC on validation dataset',
-    technologies: ['PyTorch', 'Hugging Face', 'TorchVision', 'Scikit-Learn', 'FastAPI', 'React'],
-    githubUrl: 'https://github.com/gokulav02/neuromed-ai',
+      'Engineered a desktop compression application utilizing an optimized Huffman coding algorithm core written in C++ with an intuitive desktop user interface.',
+    impactMetric: 'Lossless file size reduction using C++ engine',
+    technologies: ['C++', 'JavaScript', 'Electron', 'HTML/CSS', 'Node.js'],
+    githubUrl: 'https://github.com/Gokulovasan',
     highlights: [
-      'Utilized Grad-CAM attention overlays providing interpretable heatmaps for medical practitioners.',
-      'Quantized PyTorch weights with ONNX runtime for sub-100ms inference on CPU instances.',
+      'Built a low-level file parsing engine using standard C++ for binary tree generation.',
+      'Wrapped native executable modules with Electron to deliver an interactive GUI.',
     ],
   },
   {
-    id: 'cit-campus-connect',
-    title: 'CIT CampusConnect: Academic Portal & Research Hub',
+    id: 'replastix-innovations',
+    title: 'RePlastix Innovations: Circular Economy Platform',
     category: 'full-stack',
     categoryLabel: 'Full-Stack Web',
-    tagline: 'Campus-wide academic collaboration platform serving engineering students and faculty.',
+    tagline: 'Sustainability platform tracking plastic waste metrics and recycling analytics.',
     description:
-      'Engineered an enterprise-grade university portal featuring peer resource sharing, real-time lab equipment bookings, and automated timetable scheduling.',
-    impactMetric: '4,000+ active student users across 8 departments',
-    technologies: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS', 'Docker'],
-    githubUrl: 'https://github.com/gokulav02/cit-campus-connect',
-    demoUrl: 'https://cit-campusconnect.edu',
+      'Designed a web dashboard allowing users to log, visualize, and analyze plastic waste recycling workflows using dynamic analytical charts.',
+    impactMetric: 'Real-time recycling telemetry and interactive reporting',
+    technologies: ['Python', 'Flask', 'SQLAlchemy', 'Chart.js', 'JavaScript', 'HTML5/CSS3'],
+    githubUrl: 'https://github.com/Gokulovasan',
     highlights: [
-      'Role-based access control (RBAC) with fine-grained faculty moderation.',
-      'Reduced peer study material search latency from minutes to instant fuzzy indexing.',
+      'Implemented relational schema mappings and transactional workflows in SQLAlchemy.',
+      'Integrated interactive visual reporting dashboards powered by Chart.js.',
+    ],
+  },
+  {
+    id: 'ai-resume-analyzer',
+    title: 'Agentic Resume Analyzer & Evaluator',
+    category: 'data-science',
+    categoryLabel: 'AI & Data Science',
+    tagline: 'Automated candidate screening tool leveraging Google Gemini API and structured validation.',
+    description:
+      'Developed an intelligent candidate resume evaluator that parses document content, extracts structured entities, and scores relevance against job descriptions.',
+    impactMetric: 'Structured JSON validation with sub-second feedback',
+    technologies: ['Python', 'Streamlit', 'Google Gemini API', 'Pydantic', 'LangChain'],
+    githubUrl: 'https://github.com/Gokulovasan',
+    highlights: [
+      'Utilized Pydantic schemas to enforce structured JSON responses from Gemini LLM calls.',
+      'Designed an interactive Streamlit workspace for immediate document feedback.',
     ],
   },
 ];
-
 export const technicalSkills = [
   {
     category: 'Programming Languages',
@@ -202,5 +195,57 @@ export const technicalSkills = [
   {
     category: 'Databases & Infrastructure',
     items: ['PostgreSQL', 'Redis', 'ClickHouse', 'Docker', 'Git', 'Linux / Bash', 'CI/CD Pipelines'],
+  },
+];
+export interface CertificationItem {
+  id: string;
+  title: string;
+  issuer: string;
+  issueDate: string;
+  credentialUrl?: string;
+  description?: string;
+  skills: string[];
+}
+
+export const certificationsData: CertificationItem[] = [
+  {
+    id: 'ibm-virtual-agents',
+    title: 'IBM TechXchange Dev: Virtual Agents',
+    issuer: 'IBM',
+    issueDate: 'Jan 2025 – Feb 2025',
+    description: 'Built and configured autonomous conversational virtual agents during the IBM TechXchange Dev Day workspace.',
+    skills: ['IBM Watson', 'Virtual Agents', 'NLP', 'Conversational AI'],
+  },
+  {
+    id: 'cisco-ccna',
+    title: 'Cisco Certified Network Associate (CCNA 1, 2, 3)',
+    issuer: 'Cisco Networking Academy',
+    issueDate: '2023 – Present',
+    description: 'Comprehensive mastery in enterprise networking, IP routing, switching, subnets, security fundamentals, and network automation.',
+    skills: ['CCNA 1', 'CCNA 2', 'CCNA 3', 'Routing & Switching', 'TCP/IP Network Security'],
+  },
+  {
+    id: 'oracle-foundations-associate',
+    title: 'Oracle Certified Foundations Associate',
+    issuer: 'Oracle',
+    issueDate: 'Jan 2024 – Jan 2025',
+    description: 'Demonstrated foundational knowledge of cloud concepts, core OCI architecture, databases, and security compliance.',
+    skills: ['Oracle Cloud Infrastructure', 'Cloud Security', 'Database Management'],
+  },
+  {
+    id: 'oci-sunbird-ed-specialty',
+    title: 'Oracle Cloud Infrastructure for Sunbird Ed Specialty',
+    issuer: 'Oracle',
+    issueDate: 'Jan 2024 – May 2024',
+    description: 'Specialized certification focused on deploying and optimizing Sunbird Ed architecture on Oracle Cloud Infrastructure.',
+    skills: ['OCI Infrastructure', 'Cloud Architecture', 'DevOps Engine'],
+  },
+  {
+    id: 'aicte-industrial-automation',
+    title: 'Industrial Automation Virtual Internship',
+    issuer: 'AICTE',
+    issueDate: 'May 2024',
+    description: 'Virtual industrial automation program covering low-level embedded controllers, telemetry systems, and automated workflows.',
+    skills: ['Industrial Automation', 'Embedded Systems', 'Process Control'],
   },
 ];

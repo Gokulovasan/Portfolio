@@ -10,6 +10,7 @@ import { MetricsGrid } from './components/MetricsGrid';
 import { ExperienceSection } from './components/ExperienceSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { AcademicJourneySection } from './components/AcademicJourneySection';
+import { CertificationsSection } from './components/CertificationsSection';
 import { Footer } from './components/Footer';
 import { MetricDetailModal } from './components/MetricDetailModal';
 import { ContactModal } from './components/ContactModal';
@@ -64,6 +65,9 @@ export default function App() {
 
         {/* Academic Journey & Skills Section */}
         <AcademicJourneySection />
+
+        {/* Certifications Section */}
+        <CertificationsSection />
       </main>
 
       {/* Footer */}
