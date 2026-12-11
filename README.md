@@ -1,3 +1,8 @@
+
+
+THIS IS OPENSOURCE PROJECT PLEASE EDIT THE CONTENT IN THE INDEX.html WITH YOUR WRITING TO USEIT
+
+
 for live
 
 Install gh-pages: Run this command in your project terminal:
